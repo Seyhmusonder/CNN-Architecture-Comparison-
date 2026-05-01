@@ -1,0 +1,9 @@
+dataset/
+subset_dataset/
+images/
+labels/
+test images/
+__pycache__/
+*.h5
+*.tgz
+*.zip
